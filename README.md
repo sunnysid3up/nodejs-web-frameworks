@@ -4,19 +4,19 @@
 
 A list of popular Node.js web frameworks ranked by the number of GitHub stars, automatically updated every week.
 
-Last update: 2026-11-02T04:41:33.819Z
+Last update: 2026-11-09T04:52:49.630Z
 
 | Name          | Description          | Stars                     | Forks          | Issues               | First Commit        | Last Commit         | Language          |
 |---------------|----------------------|---------------------------|----------------|----------------------|---------------------|---------------------|-------------------|
-| [nest](https://github.com/nestjs/nest) | A progressive Node.js framework for building efficient, scalable, and enterprise-grade server-side applications with TypeScript/JavaScript 🚀 | 76961 | 8711 | 31 | 2017 | 2026-11-02 | TS |
-| [express](https://github.com/expressjs/express) | Fast, unopinionated, minimalist web framework for node. | 69586 | 25345 | 264 | 2009 | 2026-11-02 | JS |
-| [meteor](https://github.com/meteor/meteor) | Meteor, the JavaScript App Platform | 44799 | 5268 | 426 | 2012 | 2026-11-01 | JS |
-| [fastify](https://github.com/fastify/fastify) | Fast and low overhead web framework, for Node.js | 37339 | 3038 | 175 | 2016 | 2026-11-01 | JS |
-| [koa](https://github.com/koajs/koa) | Expressive middleware for node.js using ES2017 async functions | 35682 | 3243 | 52 | 2013 | 2026-11-02 | JS |
-| [sails](https://github.com/balderdashy/sails) | Realtime MVC Framework for Node.js | 22779 | 1909 | 593 | 2012 | 2026-10-30 | JS |
-| [feathers](https://github.com/feathersjs/feathers) | The API and real-time application framework | 15257 | 802 | 125 | 2011 | 2026-10-30 | TS |
-| [hapi](https://github.com/hapijs/hapi) | The Simple, Secure Framework Developers Trust | 14798 | 1354 | 57 | 2011 | 2026-11-01 | JS |
-| [loopback](https://github.com/strongloop/loopback) | LoopBack makes it easy to build modern applications that require complex integrations. | 13144 | 1168 | 18 | 2013 | 2026-11-02 | JS |
+| [nest](https://github.com/nestjs/nest) | A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀 | 76990 | 8688 | 42 | 2017 | 2026-11-09 | TS |
+| [express](https://github.com/expressjs/express) | Fast, unopinionated, minimalist web framework for node. | 69574 | 25392 | 260 | 2009 | 2026-11-09 | JS |
+| [meteor](https://github.com/meteor/meteor) | Meteor, the JavaScript App Platform | 44796 | 5276 | 448 | 2012 | 2026-11-08 | JS |
+| [fastify](https://github.com/fastify/fastify) | Fast and low overhead web framework, for Node.js | 37377 | 3052 | 185 | 2016 | 2026-11-09 | JS |
+| [koa](https://github.com/koajs/koa) | Expressive middleware for node.js using ES2017 async functions | 35681 | 3247 | 56 | 2013 | 2026-11-09 | JS |
+| [sails](https://github.com/balderdashy/sails) | Realtime MVC Framework for Node.js | 22772 | 1908 | 593 | 2012 | 2026-11-08 | JS |
+| [feathers](https://github.com/feathersjs/feathers) | The API and real-time application framework | 15256 | 803 | 126 | 2011 | 2026-11-05 | TS |
+| [hapi](https://github.com/hapijs/hapi) | The Simple, Secure Framework Developers Trust | 14797 | 1353 | 57 | 2011 | 2026-11-09 | JS |
+| [loopback](https://github.com/strongloop/loopback) | LoopBack makes it easy to build modern applications that require complex integrations. | 13140 | 1168 | 18 | 2013 | 2026-11-04 | JS |
 
 ## Contribute 
 
